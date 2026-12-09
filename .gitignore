@@ -1,0 +1,19 @@
+# Build outputs & dependencies
+**/target/
+**/node_modules/
+**/dist/
+**/dist-*/
+**/.flattened-pom.xml
+
+# IDE & Editor
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+logs/
+*.orig
+*.bak
