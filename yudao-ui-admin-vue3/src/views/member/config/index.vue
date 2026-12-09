@@ -1,7 +1,5 @@
 <template>
-  <doc-alert title="会员手册（功能开启）" url="https://doc.iocoder.cn/member/build/" />
-
-  <ContentWrap>
+<ContentWrap>
     <el-form
       ref="formRef"
       :model="formData"

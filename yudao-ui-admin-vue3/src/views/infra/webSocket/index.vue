@@ -1,7 +1,5 @@
 <template>
-  <doc-alert title="WebSocket 实时通信" url="https://doc.iocoder.cn/websocket/" />
-
-  <!-- 状态栏 -->
+<!-- 状态栏 -->
   <el-card shadow="never" class="mb-12px">
     <div class="grid grid-cols-5 gap-16px">
       <div v-for="item in statusItems" :key="item.label">

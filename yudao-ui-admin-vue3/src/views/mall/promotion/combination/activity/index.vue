@@ -1,7 +1,5 @@
 <template>
-  <doc-alert title="【营销】拼团活动" url="https://doc.iocoder.cn/mall/promotion-combination/" />
-
-  <ContentWrap>
+<ContentWrap>
     <!-- 搜索工作栏 -->
     <el-form
       ref="queryFormRef"

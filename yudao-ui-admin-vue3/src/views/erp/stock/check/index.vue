@@ -1,10 +1,5 @@
 <template>
-  <doc-alert
-    title="【库存】库存调拨、库存盘点"
-    url="https://doc.iocoder.cn/erp/stock-move-check/"
-  />
-
-  <ContentWrap>
+<ContentWrap>
     <!-- 搜索工作栏 -->
     <el-form
       class="-mb-15px"

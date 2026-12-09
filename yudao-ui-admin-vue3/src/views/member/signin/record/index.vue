@@ -1,7 +1,5 @@
 <template>
-  <doc-alert title="会员等级、积分、签到" url="https://doc.iocoder.cn/member/level/" />
-
-  <ContentWrap>
+<ContentWrap>
     <!-- 搜索工作栏 -->
     <el-form
       class="-mb-15px"

@@ -1,7 +1,5 @@
 <template>
-  <doc-alert title="支付功能开启" url="https://doc.iocoder.cn/pay/build/" />
-
-  <!-- 搜索工作栏 -->
+<!-- 搜索工作栏 -->
   <ContentWrap>
     <el-form
       class="-mb-15px"

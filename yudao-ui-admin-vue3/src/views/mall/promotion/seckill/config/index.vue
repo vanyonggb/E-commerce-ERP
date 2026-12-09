@@ -1,7 +1,5 @@
 <template>
-  <doc-alert title="【营销】秒杀活动" url="https://doc.iocoder.cn/mall/promotion-seckill/" />
-
-  <ContentWrap>
+<ContentWrap>
     <!-- 搜索工作栏 -->
     <el-form
       class="-mb-15px"
